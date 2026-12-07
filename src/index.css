@@ -1,49 +1,59 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap");
 
 :root {
-  font-family: 'DM Sans', sans-serif;
-  color: var(--ink);
-  background: var(--canvas);
+  font-family: "DM Sans", sans-serif;
+  color: #171a21;
+  background: #f4f5f7;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --ink: #1c302b;
-  --muted: #687d74;
-  --line: #dfe9e1;
-  --paper: #fffefa;
-  --canvas: #f3f7f2;
-  --teal: #287b66;
-  --teal-dark: #1d5e4d;
-  --mint: #e3f0e7;
-  --blue-soft: #e7eef5;
-  --accent: #d99f4b;
-  --accent-soft: #fbf0dc;
-  --focus: #e3ad5c;
-  --shadow: 28, 63, 49;
+  --ink: #171a21;
+  --muted: #747985;
+  --line: #e3e5e9;
+  --paper: #ffffff;
+  --canvas: #f4f5f7;
+  --teal: #4f70e8;
+  --teal-dark: #3457c7;
+  --mint: #edf1ff;
+  --blue-soft: #edf4ff;
+  --accent: #f5b842;
+  --accent-soft: #fff4d8;
+  --focus: #f5b842;
 }
 
 * {
   box-sizing: border-box;
 }
 
+html {
+  background: var(--canvas);
+  scroll-behavior: smooth;
+}
+
 body {
   min-width: 320px;
   min-height: 100vh;
   margin: 0;
-  background: var(--canvas);
-  transition: background 180ms ease;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(79, 112, 232, 0.06), transparent 22rem),
+    var(--canvas);
+  transition: background 220ms ease;
 }
 
 button,
-select {
+select,
+input,
+textarea {
   font: inherit;
 }
 
 button,
 a,
-select {
+select,
+input,
+textarea {
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -61,6 +71,6 @@ a {
 }
 
 ::selection {
-  color: var(--teal-dark);
-  background: var(--mint);
+  color: #fff;
+  background: #4f70e8;
 }
